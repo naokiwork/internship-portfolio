@@ -164,16 +164,17 @@ secreview を直し、git リポジトリの中では「git がプロジェク�
 
 ## 今後の課題
 
-- [ ] 編集フォームで体重（`weightKg`）が消えるバグの修正（データが消える不具合で、セキュリティではないので別PR）
+- [x] 編集フォームで体重（`weightKg`）とメモが消えるバグの修正 → [PR #53](https://github.com/naokiwork/training_app/pull/53)（データが消える不具合で、セキュリティではないので別PR）
 - [ ] nonce を使った CSP にして `'unsafe-inline'` をなくす
 - [ ] ヒントのない脆弱なコードで、もう一度精度を測る
 - [ ] ルールベースのツール（Semgrep）と結果を比べる
 - [ ] API キーを使って、PR に自動でコメントする GitHub Action にする
 
-## 状態（2026-12-14 時点）
+## 状態（2026-12-17 時点）
 
 | PR | 内容 | 状態 |
 |---|---|---|
 | [#50](https://github.com/naokiwork/training_app/pull/50) | セキュリティ強化（CSP・検証・CI） | レビュー待ち（CI 成功） |
 | [#51](https://github.com/naokiwork/training_app/pull/51) | 依存パッケージの更新（42 → 0件） | マージ済み |
 | [#52](https://github.com/naokiwork/training_app/pull/52) | バックアップ検証の完成 | レビュー待ち（CI 成功、#50 の上に作成） |
+| [#53](https://github.com/naokiwork/training_app/pull/53) | 編集で体重とメモが消えるバグの修正 | レビュー待ち（#52 の上に作成） |
