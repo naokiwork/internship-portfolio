@@ -15,13 +15,13 @@
 
 ## フェーズ1：training_app の仕上げ
 
-### 1-1. 放置されている PR を整理する（13件）
-- [ ] 1. 各 Dependabot PR について、main がすでにそのバージョン以上か確認する（#51 で更新済みのものが多い）
-- [ ] 2. 更新済みのものは、理由をコメントしてクローズする
-- [ ] 3. まだのものは1つの PR にまとめて更新する。メジャー更新（TypeScript 6、ESLint 10、Tailwind 4、actions v6）は1つずつ試し、壊れるものは理由をコメントして見送る
-- [ ] 4. actions v6 は、Dependabot の PR ではなく、コミット SHA 固定のまま更新する
-- [ ] 5. Cloudflare の自動設定 PR（#21）は、main にすでに入っていればクローズする
-- [ ] 6. lint・型チェック・ビルド・Cloudflare 用ビルド・CI → マージ → 本番に反映 → 本番で確認
+### 1-1. 放置されている PR を整理する（13件） ✅
+- [x] 1. 各 Dependabot PR を main と照らし合わせた
+- [x] 2. 更新済みの5件（#49 #48 #46 #43 #34）は、理由をコメントしてクローズ
+- [x] 3. 残りは [PR #54](https://github.com/naokiwork/training_app/pull/54) にまとめて更新：TypeScript 6.0（7 は typescript-eslint が未対応で lint が壊れるため見送り）、Tailwind 4.3（公式ツールで移行し、8ページの全要素のスタイルを前後で比較）、eslint-config-next・@types/node。**ESLint 10 は、依存プラグインが未対応のため見送り**（#42 に理由をコメント）
+- [x] 4. actions は Dependabot の v6 ではなく最新の **v7** に、SHA 固定のまま更新
+- [x] 5. #21 は main に入っていたのでクローズ。抜けていた `.gitignore`（`.wrangler`、`.dev.vars*`）は #54 で追加
+- [x] 6. 途中で新しい脆弱性（semver 6 の ReDoS）が公開されていたので一緒に修正 → 0件。CI 成功 → マージ → 本番に反映し、本番で確認済み
 
 ### 1-2. CSP から `'unsafe-inline'` をなくす
 - [ ] 1. Next.js 16 と OpenNext（Cloudflare）で、nonce を使う CSP が動くか調べる
