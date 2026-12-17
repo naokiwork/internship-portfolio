@@ -10,7 +10,7 @@
 
 | # | プロジェクト | 一言で | 分野 | 主な技術 | 期間 | 状態 |
 |---|---|---|---|---|---|---|
-| 01 | [secreview](projects/01-secreview/README.md) | Claudeを使ったセキュリティコードレビューCLIを作り、自分のアプリを診断して修正した | AppSec / セキュアコーディング | TypeScript, Claude Code, Zod, Next.js, GitHub Actions | 2026-12 | ✅ 公開済み・修正PR 3件 |
+| 01 | [secreview](projects/01-secreview/README.md) | Claudeを使ったセキュリティコードレビューCLIを作り、自分のアプリを診断して修正した | AppSec / セキュアコーディング | TypeScript, Claude Code, Zod, Next.js, GitHub Actions | 2026-12 | ✅ 公開済み・修正PR 4件マージ済み |
 
 <!-- 新しいプロジェクトを追加するときは、上の表に1行足して、projects/ にページを作る（下の「追加のしかた」を参照） -->
 

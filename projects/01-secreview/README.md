@@ -6,7 +6,7 @@
 | 分野 | アプリケーションセキュリティ（AppSec）、セキュアコーディング |
 | 技術 | TypeScript, Node.js, Claude Code（`claude -p`）, Zod, Next.js, IndexedDB, GitHub Actions |
 | リポジトリ | ツール：[naokiwork/secreview](https://github.com/naokiwork/secreview)　／　診断したアプリ：[naokiwork/training_app](https://github.com/naokiwork/training_app) |
-| 成果物 | CLIツール1つ、修正PR 3件（[#50](https://github.com/naokiwork/training_app/pull/50)・[#51](https://github.com/naokiwork/training_app/pull/51)・[#52](https://github.com/naokiwork/training_app/pull/52)） |
+| 成果物 | CLIツール1つ、修正PR 4件・すべてマージ済み（[#50](https://github.com/naokiwork/training_app/pull/50)・[#51](https://github.com/naokiwork/training_app/pull/51)・[#52](https://github.com/naokiwork/training_app/pull/52)・[#53](https://github.com/naokiwork/training_app/pull/53)） |
 
 ## 30秒でわかる要約
 
@@ -174,7 +174,7 @@ secreview を直し、git リポジトリの中では「git がプロジェク�
 
 | PR | 内容 | 状態 |
 |---|---|---|
-| [#50](https://github.com/naokiwork/training_app/pull/50) | セキュリティ強化（CSP・検証・CI） | レビュー待ち（CI 成功） |
+| [#50](https://github.com/naokiwork/training_app/pull/50) | セキュリティ強化（CSP・検証・CI） | マージ済み |
 | [#51](https://github.com/naokiwork/training_app/pull/51) | 依存パッケージの更新（42 → 0件） | マージ済み |
-| [#52](https://github.com/naokiwork/training_app/pull/52) | バックアップ検証の完成 | レビュー待ち（CI 成功、#50 の上に作成） |
-| [#53](https://github.com/naokiwork/training_app/pull/53) | 編集で体重とメモが消えるバグの修正 | レビュー待ち（#52 の上に作成） |
+| [#52](https://github.com/naokiwork/training_app/pull/52) | バックアップ検証の完成 | マージ済み |
+| [#53](https://github.com/naokiwork/training_app/pull/53) | 編集で体重とメモが消えるバグの修正 | マージ済み |
