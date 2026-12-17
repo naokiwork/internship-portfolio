@@ -23,12 +23,11 @@
 - [x] 5. #21 は main に入っていたのでクローズ。抜けていた `.gitignore`（`.wrangler`、`.dev.vars*`）は #54 で追加
 - [x] 6. 途中で新しい脆弱性（semver 6 の ReDoS）が公開されていたので一緒に修正 → 0件。CI 成功 → マージ → 本番に反映し、本番で確認済み
 
-### 1-2. CSP から `'unsafe-inline'` をなくす
-- [ ] 1. Next.js 16 と OpenNext（Cloudflare）で、nonce を使う CSP が動くか調べる
-- [ ] 2. 動くなら実装する。リクエストごとに nonce を作り、`script-src 'self' 'nonce-…' 'strict-dynamic'` にする
-- [ ] 3. 本番ビルドとプレビュー URL で、全ページが動き、コンソールに CSP 違反がないことを確認する
-- [ ] 4. PR → CI → マージ → 本番に反映 → 本番でヘッダーと動作を確認
-- [ ] 5. 動かない場合は、理由を記録して今の設定のままにする
+### 1-2. CSP から `'unsafe-inline'` をなくす ✅
+- [x] `proxy.ts` でリクエストごとに nonce を作り、`script-src 'self' 'nonce-…' 'strict-dynamic'` にした → [PR #55](https://github.com/naokiwork/training_app/pull/55)
+- [x] ローカルの本番ビルドで確認：13個のスクリプトすべてに nonce が付き、nonce は毎回変わる。注入した `onerror` と `javascript:` リンクはブロックされた。普段の操作では違反 0 件
+- [x] Cloudflare のプレビューでも8ページで確認 → マージ → 本番に反映し、本番のヘッダーを確認済み
+- `style-src` は `'unsafe-inline'` のまま（インラインのスタイルではコードを実行できないため）
 
 ## フェーズ2：secreview の強化
 
